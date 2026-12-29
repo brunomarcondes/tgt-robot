@@ -1,0 +1,33 @@
+name: Publicar versão pronta
+on:
+  workflow_dispatch:
+    inputs:
+      tag: { description: 'Versão pronta (ex.: ep02-teste)', required: true }
+      mode: { description: 'private = teste; live = público', default: private, type: choice, options: [private, live] }
+permissions: { contents: write }
+concurrency: { group: producao, cancel-in-progress: false }
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env: { TAG: '${{ inputs.tag }}', PUB_MODE: '${{ inputs.mode }}', GH_TOKEN: '${{ github.token }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/setup
+      - env:
+          WINDSOR_API_KEY: ${{ secrets.WINDSOR_API_KEY }}
+          WINDSOR_ACCOUNT: ${{ secrets.WINDSOR_ACCOUNT }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          [[ "$TAG" =~ ^ep[0-9]{2,3}-(eleven|teste)$ ]] || { echo "::error::versão inválida"; exit 1; }
+          EP="${TAG%%-*}"; mkdir -p "build/$EP"; gh release download "$TAG" -D "build/$EP" --clobber
+          export RELEASE_URL="https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG"
+          python robot/publish.py "$EP" "$TAG"
+      - if: always()
+        run: |
+          git add episodes/*/published.json 2>/dev/null || exit 0
+          git diff --cached --quiet && exit 0
+          git config user.name "Robo TGT"; git config user.email "robo@users.noreply.github.com"
+          git commit -m "$TAG publicado"; git pull --rebase; git push
