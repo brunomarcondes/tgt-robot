@@ -1,0 +1,1371 @@
+{
+ "id": "ep02",
+ "slug": "tgt-ep02-fake-currency",
+ "title": "The Fake Currency That Saved Brazil",
+ "titleLines": [
+  "The Fake Currency",
+  "That Saved Brazil"
+ ],
+ "next": "Argentina’s Hyperinflation, Explained",
+ "thesis": "O Real funcionou porque o Brasil criou a confiança antes de imprimir o dinheiro.",
+ "intro": "In March 1994, Brazil launched a currency with no bills and no coins. Four months later, it had broken an inflation of forty-seven percent a month. This is the story of the URV: an idea from an academic paper that taught a country to trust money again, before the money existed.",
+ "tags": [
+  "Plano Real",
+  "URV",
+  "Brazil economy",
+  "hyperinflation",
+  "Brazilian real",
+  "inflation",
+  "economic history",
+  "Latin America",
+  "Fernando Henrique Cardoso",
+  "monetary reform"
+ ],
+ "shortTitle": "Brazil Launched a Currency That Did Not Exist #shorts",
+ "shortDescription": "In 1994, Brazil launched a currency with no bills and no coins. Four months later, inflation collapsed. Full story on the channel.\n\nNarration uses an AI-generated voice.",
+ "thumb": {
+  "kicker": "Brazil, 1994",
+  "big": "FAKE",
+  "sub": "The money did not exist"
+ },
+ "chapters": [
+  [
+   "On March 1st",
+   "A currency that did not exist"
+  ],
+  [
+   "To see why it was needed",
+   "Four currencies in eight years"
+  ],
+  [
+   "In 1984, two Brazilian",
+   "The strange proposal"
+  ],
+  [
+   "In May 1993",
+   "The URV"
+  ],
+  [
+   "Then, on July 1st, 1994",
+   "The day it became real"
+  ],
+  [
+   "But the real was not magic",
+   "The price of stability"
+  ],
+  [
+   "In 1990, Brazil grabbed",
+   "Why it worked"
+  ]
+ ],
+ "short": [
+  [
+   "On March 1st, 1994",
+   "an academic paper for ten years."
+  ],
+  [
+   "They called it the URV",
+   "in the old money."
+  ],
+  [
+   "Now imagine a pair of shoes",
+   "Twenty. Twenty. Twenty."
+  ],
+  [
+   "In June, prices had risen",
+   "less than two."
+  ],
+  [
+   "Money is a promise.",
+   "printed the money later."
+  ]
+ ],
+ "people": [
+  {
+   "name": "Fernando Henrique Cardoso",
+   "sources": [
+    {
+     "name": "Fernando Henrique Cardoso, biography",
+     "url": "https://pt.wikipedia.org/wiki/Presidente_Fernando_Henrique_Cardoso"
+    }
+   ]
+  },
+  {
+   "name": "Persio Arida",
+   "sources": [
+    {
+     "name": "Persio Arida, Observações sobre o Plano Real, Economia Aplicada, 1999",
+     "url": "https://periodicos.usp.br/ecoa/article/download/222347/203004/679823"
+    }
+   ]
+  },
+  {
+   "name": "André Lara Resende",
+   "sources": [
+    {
+     "name": "Arida and Lara Resende, Inertial Inflation and Monetary Reform in Brazil, PUC-Rio, 1985",
+     "url": "https://www.econ.puc-rio.br/uploads/adm/trabalhos/files/td85.pdf"
+    }
+   ]
+  },
+  {
+   "name": "Rudi Dornbusch",
+   "sources": [
+    {
+     "name": "Persio Arida, Observações sobre o Plano Real, Economia Aplicada, 1999",
+     "url": "https://periodicos.usp.br/ecoa/article/download/222347/203004/679823"
+    }
+   ]
+  },
+  {
+   "name": "Itamar Franco",
+   "sources": [
+    {
+     "name": "Fernando Henrique Cardoso, biography",
+     "url": "https://pt.wikipedia.org/wiki/Presidente_Fernando_Henrique_Cardoso"
+    }
+   ]
+  },
+  {
+   "name": "Lula",
+   "sources": [
+    {
+     "name": "1994 Brazilian general election, poll compilation",
+     "url": "https://en.wikipedia.org/wiki/1994_Brazilian_general_election"
+    }
+   ]
+  }
+ ],
+ "images": {
+  "fhc": {
+   "portrait": true,
+   "file": "fhc",
+   "credit": "Photo: Sérgio Andrade/A2 Fotografia, public domain"
+  }
+ },
+ "claims": [
+  {
+   "text": "On March 1st, 1994, Brazil launched a currency",
+   "sources": [
+    {
+     "name": "Law 8.880 of 1994, on the URV and the real",
+     "url": "https://planalto.gov.br/ccivil_03/LEIS/L8880.htm"
+    },
+    {
+     "name": "Provisional Measure 482 of 1994",
+     "url": "https://planalto.gov.br/ccivil_03/mpv/1990-1995/482.htm"
+    }
+   ],
+   "primary": true
+  },
+  {
+   "text": "salaries across the country were set in it",
+   "sources": [
+    {
+     "name": "Law 8.880 of 1994, on the URV and the real",
+     "url": "https://planalto.gov.br/ccivil_03/LEIS/L8880.htm"
+    }
+   ],
+   "primary": true
+  },
+  {
+   "text": "inflation fell from forty-seven percent a month to less than seven",
+   "sources": [
+    {
+     "name": "IBGE, consumer price index (IPCA), 1993 to 1995",
+     "url": "https://biblioteca.ibge.gov.br/visualizacao/periodicos/236/inpc_ipca_1995_fev.pdf"
+    }
+   ],
+   "primary": true
+  },
+  {
+   "text": "sitting in an academic paper for ten years",
+   "sources": [
+    {
+     "name": "Persio Arida, Observações sobre o Plano Real, Economia Aplicada, 1999",
+     "url": "https://periodicos.usp.br/ecoa/article/download/222347/203004/679823"
+    },
+    {
+     "name": "Arida and Lara Resende, Inertial Inflation and Monetary Reform in Brazil, PUC-Rio, 1985",
+     "url": "https://www.econ.puc-rio.br/uploads/adm/trabalhos/files/td85.pdf"
+    }
+   ]
+  },
+  {
+   "text": "In 1993, they rose almost two thousand five hundred percent",
+   "sources": [
+    {
+     "name": "IBGE, consumer price index (IPCA), 1993 to 1995",
+     "url": "https://biblioteca.ibge.gov.br/visualizacao/periodicos/236/inpc_ipca_1995_fev.pdf"
+    },
+    {
+     "name": "Historical IPCA series, 1993: 2,477 percent",
+     "url": "https://www.adrianofreire.com.br/blog/inflacao-brasil-historico-30-anos-investidor"
+    }
+   ]
+  },
+  {
+   "text": "The cruzado, in 1986",
+   "sources": [
+    {
+     "name": "Central Bank of Brazil, history of monetary reforms",
+     "url": "https://www.bcb.gov.br/ingles/museu-espacos/refmone-i.asp?frame=1"
+    }
+   ],
+   "primary": true
+  },
+  {
+   "text": "The new cruzado, in 1989",
+   "sources": [
+    {
+     "name": "Central Bank of Brazil, history of monetary reforms",
+     "url": "https://www.bcb.gov.br/ingles/museu-espacos/refmone-i.asp?frame=1"
+    }
+   ],
+   "primary": true
+  },
+  {
+   "text": "The cruzeiro, in 1990",
+   "sources": [
+    {
+     "name": "Central Bank of Brazil, history of monetary reforms",
+     "url": "https://www.bcb.gov.br/ingles/museu-espacos/refmone-i.asp?frame=1"
+    }
+   ],
+   "primary": true
+  },
+  {
+   "text": "The cruzeiro real, in 1993",
+   "sources": [
+    {
+     "name": "Central Bank of Brazil, history of monetary reforms",
+     "url": "https://www.bcb.gov.br/ingles/museu-espacos/refmone-i.asp?frame=1"
+    }
+   ],
+   "primary": true
+  },
+  {
+   "text": "In 1984, two Brazilian economists",
+   "sources": [
+    {
+     "name": "Persio Arida, Observações sobre o Plano Real, Economia Aplicada, 1999",
+     "url": "https://periodicos.usp.br/ecoa/article/download/222347/203004/679823"
+    },
+    {
+     "name": "Arida and Lara Resende, Inertial Inflation and Monetary Reform in Brazil, PUC-Rio, 1985",
+     "url": "https://www.econ.puc-rio.br/uploads/adm/trabalhos/files/td85.pdf"
+    }
+   ]
+  },
+  {
+   "text": "Create a second currency, one that inflation cannot touch",
+   "kind": "narrative",
+   "sources": []
+  },
+  {
+   "text": "switch the old one off",
+   "kind": "narrative",
+   "sources": []
+  },
+  {
+   "text": "called it the Larida plan",
+   "sources": [
+    {
+     "name": "Persio Arida, Observações sobre o Plano Real, Economia Aplicada, 1999",
+     "url": "https://periodicos.usp.br/ecoa/article/download/222347/203004/679823"
+    },
+    {
+     "name": "A estabilização em dois registros, Estudos Econômicos",
+     "url": "https://www.scielo.br/j/ee/a/6GJRcjVD8LL9dMCWC4NZQpg/"
+    }
+   ]
+  },
+  {
+   "text": "But in 1986, Brazil chose something simpler",
+   "sources": [
+    {
+     "name": "A estabilização em dois registros, Estudos Econômicos",
+     "url": "https://www.scielo.br/j/ee/a/6GJRcjVD8LL9dMCWC4NZQpg/"
+    }
+   ],
+   "primary": true
+  },
+  {
+   "text": "Arida was on that team too",
+   "sources": [
+    {
+     "name": "A estabilização em dois registros, Estudos Econômicos",
+     "url": "https://www.scielo.br/j/ee/a/6GJRcjVD8LL9dMCWC4NZQpg/"
+    }
+   ],
+   "primary": true
+  },
+  {
+   "text": "In May 1993, President Itamar Franco handed the finance ministry",
+   "sources": [
+    {
+     "name": "Fernando Henrique Cardoso, biography",
+     "url": "https://pt.wikipedia.org/wiki/Presidente_Fernando_Henrique_Cardoso"
+    },
+    {
+     "name": "1994 Brazilian general election, poll compilation",
+     "url": "https://en.wikipedia.org/wiki/1994_Brazilian_general_election"
+    }
+   ]
+  },
+  {
+   "text": "raising taxes, and holding back spending",
+   "sources": [
+    {
+     "name": "World Development article on the Real Plan",
+     "url": "https://edisciplinas.usp.br/mod/resource/view.php?id=2662856"
+    },
+    {
+     "name": "IMF Independent Evaluation Office, Brazil annex, 2003",
+     "url": "https://ieo.imf.org/-/media/ieo/files/evaluations/completed/07-28-2003-imf-and-recent-capital-account-crises-indonesia-korea-brazil/capital-account-crises-annex-3.pdf"
+    }
+   ]
+  },
+  {
+   "text": "One URV was worth about one US dollar",
+   "sources": [
+    {
+     "name": "EBC, The 1994 Real Plan",
+     "url": "https://www.ebc.com/forex/1994-real-plan-brazil"
+    },
+    {
+     "name": "URV daily values, Central Bank of Brazil data",
+     "url": "https://en.wikipedia.org/wiki/Unidade_real_de_valor"
+    }
+   ]
+  },
+  {
+   "text": "six hundred and forty-seven cruzeiros reais",
+   "sources": [
+    {
+     "name": "Law 8.880 of 1994, on the URV and the real",
+     "url": "https://planalto.gov.br/ccivil_03/LEIS/L8880.htm"
+    },
+    {
+     "name": "URV daily values, Central Bank of Brazil data",
+     "url": "https://en.wikipedia.org/wiki/Unidade_real_de_valor"
+    }
+   ]
+  },
+  {
+   "text": "two thousand seven hundred and fifty",
+   "sources": [
+    {
+     "name": "EBC, The 1994 Real Plan",
+     "url": "https://www.ebc.com/forex/1994-real-plan-brazil"
+    },
+    {
+     "name": "URV daily values, Central Bank of Brazil data",
+     "url": "https://en.wikipedia.org/wiki/Unidade_real_de_valor"
+    }
+   ]
+  },
+  {
+   "text": "Now imagine a pair of shoes that costs twenty URVs",
+   "kind": "illustration",
+   "sources": []
+  },
+  {
+   "text": "the price more than quadruples in four months",
+   "sources": [
+    {
+     "name": "URV daily values, Central Bank of Brazil data",
+     "url": "https://en.wikipedia.org/wiki/Unidade_real_de_valor"
+    }
+   ],
+   "kind": "derived",
+   "how": "2750 / 647.50 = 4.25"
+  },
+  {
+   "text": "Twenty.",
+   "kind": "narrative",
+   "sources": []
+  },
+  {
+   "text": "Then, on July 1st, 1994",
+   "sources": [
+    {
+     "name": "Law 8.880 of 1994, on the URV and the real",
+     "url": "https://planalto.gov.br/ccivil_03/LEIS/L8880.htm"
+    },
+    {
+     "name": "EBC, The 1994 Real Plan",
+     "url": "https://www.ebc.com/forex/1994-real-plan-brazil"
+    }
+   ]
+  },
+  {
+   "text": "One URV became one real",
+   "sources": [
+    {
+     "name": "Law 8.880 of 1994, on the URV and the real",
+     "url": "https://planalto.gov.br/ccivil_03/LEIS/L8880.htm"
+    },
+    {
+     "name": "EBC, The 1994 Real Plan",
+     "url": "https://www.ebc.com/forex/1994-real-plan-brazil"
+    }
+   ]
+  },
+  {
+   "text": "More than nine hundred million banknotes",
+   "sources": [
+    {
+     "name": "Agência Brasil, 25 years of the real",
+     "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2019-07/25-anos-do-real-ex-diretor-do-bc-diz-que-risco-de"
+    },
+    {
+     "name": "Jornal de Brasília, on the printing of the real",
+     "url": "https://jornaldebrasilia.com.br/noticias/economia/governo-contratou-empresas-estrangeiras-para-trocar-toda-a-moeda-em-1994/"
+    }
+   ]
+  },
+  {
+   "text": "part of them had been printed in Europe",
+   "sources": [
+    {
+     "name": "Jornal de Brasília, on the printing of the real",
+     "url": "https://jornaldebrasilia.com.br/noticias/economia/governo-contratou-empresas-estrangeiras-para-trocar-toda-a-moeda-em-1994/"
+    }
+   ],
+   "primary": true
+  },
+  {
+   "text": "In June, prices had risen forty-seven percent",
+   "sources": [
+    {
+     "name": "IBGE, consumer price index (IPCA), 1993 to 1995",
+     "url": "https://biblioteca.ibge.gov.br/visualizacao/periodicos/236/inpc_ipca_1995_fev.pdf"
+    }
+   ],
+   "primary": true
+  },
+  {
+   "text": "In July, less than seven",
+   "sources": [
+    {
+     "name": "IBGE, consumer price index (IPCA), 1993 to 1995",
+     "url": "https://biblioteca.ibge.gov.br/visualizacao/periodicos/236/inpc_ipca_1995_fev.pdf"
+    }
+   ],
+   "primary": true
+  },
+  {
+   "text": "In August, less than two",
+   "sources": [
+    {
+     "name": "IBGE, consumer price index (IPCA), 1993 to 1995",
+     "url": "https://biblioteca.ibge.gov.br/visualizacao/periodicos/236/inpc_ipca_1995_fev.pdf"
+    }
+   ],
+   "primary": true
+  },
+  {
+   "text": "inflation for the entire year was under two percent",
+   "sources": [
+    {
+     "name": "FURB, annual inflation series with IBGE data",
+     "url": "https://www.sigad.furb.br/_files/ugd/4b83e6_ccabce4d36df4f20b6ad3c43498621d6.pdf"
+    },
+    {
+     "name": "IBGE, consumer price index (IPCA), 1993 to 1995",
+     "url": "https://biblioteca.ibge.gov.br/visualizacao/periodicos/236/inpc_ipca_1995_fev.pdf"
+    }
+   ]
+  },
+  {
+   "text": "In May, polls had Lula far ahead of Cardoso",
+   "sources": [
+    {
+     "name": "1994 Brazilian general election, poll compilation",
+     "url": "https://en.wikipedia.org/wiki/1994_Brazilian_general_election"
+    },
+    {
+     "name": "Mendes and Venturi (Datafolha), Opinião Pública, 1994",
+     "url": "https://www.cesop.unicamp.br/vw/1IE*HMDM_MDA_60e3c_"
+    }
+   ]
+  },
+  {
+   "text": "with fifty-four percent of the vote",
+   "sources": [
+    {
+     "name": "O Povo, on the 1994 election",
+     "url": "https://mais.opovo.com.br/colunistas/opovo-e-historia/2026/10/25/fernando-henrique-cardoso-a-eleicao-do-real.html"
+    },
+    {
+     "name": "1994 Brazilian general election, poll compilation",
+     "url": "https://en.wikipedia.org/wiki/1994_Brazilian_general_election"
+    }
+   ]
+  },
+  {
+   "text": "The International Monetary Fund refused to back the plan",
+   "sources": [
+    {
+     "name": "IMF Independent Evaluation Office, Brazil annex, 2003",
+     "url": "https://ieo.imf.org/-/media/ieo/files/evaluations/completed/07-28-2003-imf-and-recent-capital-account-crises-indonesia-korea-brazil/capital-account-crises-annex-3.pdf"
+    }
+   ],
+   "primary": true
+  },
+  {
+   "text": "let the real become too expensive",
+   "sources": [
+    {
+     "name": "NBER, Brazil in the 1997-1999 Financial Turmoil",
+     "url": "https://www.nber.org/crisis/brazil_report.html"
+    },
+    {
+     "name": "IMF Independent Evaluation Office, Brazil annex, 2003",
+     "url": "https://ieo.imf.org/-/media/ieo/files/evaluations/completed/07-28-2003-imf-and-recent-capital-account-crises-indonesia-korea-brazil/capital-account-crises-annex-3.pdf"
+    }
+   ]
+  },
+  {
+   "text": "In January 1999, the link to the dollar broke",
+   "sources": [
+    {
+     "name": "NBER, Brazil in the 1997-1999 Financial Turmoil",
+     "url": "https://www.nber.org/crisis/brazil_report.html"
+    },
+    {
+     "name": "CEPAL, on Brazilian fiscal policy",
+     "url": "https://repositorio.cepal.org/bitstreams/420b020d-a23f-4f7a-86a3-ce87ffcb592e/download"
+    }
+   ]
+  },
+  {
+   "text": "In 1990, Brazil grabbed people's money",
+   "sources": [
+    {
+     "name": "Bresser-Pereira and Nakano, on the first Collor Plan, 1991",
+     "url": "https://mail.bresserpereira.org.br/documents/REP/rep-lc-2025/44-6-v11-n4-1991.pdf"
+    }
+   ],
+   "primary": true
+  },
+  {
+   "text": "In 1994, it did the opposite",
+   "sources": [
+    {
+     "name": "A estabilização em dois registros, Estudos Econômicos",
+     "url": "https://www.scielo.br/j/ee/a/6GJRcjVD8LL9dMCWC4NZQpg/"
+    }
+   ],
+   "primary": true
+  },
+  {
+   "text": "For four months, Brazil kept the promise first",
+   "sources": [
+    {
+     "name": "Law 8.880 of 1994, on the URV and the real",
+     "url": "https://planalto.gov.br/ccivil_03/LEIS/L8880.htm"
+    },
+    {
+     "name": "EBC, The 1994 Real Plan",
+     "url": "https://www.ebc.com/forex/1994-real-plan-brazil"
+    }
+   ]
+  }
+ ],
+ "script": [
+  "On March 1st, 1994, Brazil launched a currency that did not exist. There were no bills. There were no coins. You could not put it in your wallet, and you could not buy a coffee with it.",
+  "And yet, from that day on, salaries across the country were set in it.",
+  "Four months later, inflation fell from forty-seven percent a month to less than seven. Brazil had spent almost a decade trying to kill inflation by force. This time, it used an idea. And that idea had been sitting in an academic paper for ten years.",
+  {
+   "id": "title",
+   "pause": 4.4
+  },
+  "To see why it was needed, look at the prices. In 1993, they rose almost two thousand five hundred percent.",
+  "Brazil kept changing its money. The cruzado, in 1986. The new cruzado, in 1989. The cruzeiro, in 1990. The cruzeiro real, in 1993. New names, new bills, same problem.",
+  "It had tried freezing prices. It had even tried freezing people's savings. That was our last story. Nothing held.",
+  "The reason was hiding in plain sight: memory. The landlord raises the rent, because bread went up. The baker raises the price of bread, because wages went up. And wages go up, because of last month's inflation. Economists called it inertial inflation. Prices rise today, mostly because they rose yesterday.",
+  "In 1984, two Brazilian economists, Persio Arida and André Lara Resende, took a strange proposal to a conference in Washington. Don't fight the habit. Use it.",
+  "Create a second currency, one that inflation cannot touch, and let it circulate next to the bad one. People will move their prices to the good money. And once everyone has moved, switch the old one off.",
+  "The economist Rudi Dornbusch merged their names, and called it the Larida plan.",
+  "But in 1986, Brazil chose something simpler: a price freeze. Arida was on that team too. The freeze collapsed, and the strange idea went back in the drawer.",
+  "In May 1993, President Itamar Franco handed the finance ministry to a sociologist, Fernando Henrique Cardoso. He was not an economist. So he surrounded himself with them, and the authors of the strange idea came back.",
+  "First came the boring part: raising taxes, and holding back spending. Then came the invention. They called it the URV, the Real Unit of Value. One URV was worth about one US dollar. And every day, the central bank announced its price in the old money.",
+  "On March 1st, six hundred and forty-seven cruzeiros reais. On June 30th, two thousand seven hundred and fifty.",
+  "Now imagine a pair of shoes that costs twenty URVs. In the old money, the price more than quadruples in four months. In URVs, it never moves. Twenty. Twenty. Twenty.",
+  "That was the trick. Salaries switched first, by law. Contracts followed, and then price tags. Day after day, Brazilians learned to think in a money that was stable, because it was not money yet.",
+  "Then, on July 1st, 1994, the imaginary became real. Literally. One URV became one real, the currency Brazil still uses today.",
+  "More than nine hundred million banknotes were already waiting inside the banks. There were so many that part of them had been printed in Europe.",
+  "In June, prices had risen forty-seven percent. In July, less than seven. In August, less than two. Four years later, inflation for the entire year was under two percent.",
+  "It changed politics too. In May, polls had Lula far ahead of Cardoso, who had left the ministry to run for president. In October, Cardoso won in the first round, with fifty-four percent of the vote.",
+  "But the real was not magic. The International Monetary Fund refused to back the plan, because it thought the budget cuts were too weak. To protect the new currency, Brazil kept interest rates very high, and let the real become too expensive. In January 1999, the link to the dollar broke, and the currency plunged.",
+  "And still, the old spiral did not come back.",
+  "In 1990, Brazil grabbed people's money to stop inflation, and lost their trust. In 1994, it did the opposite. It announced every step in advance, and let people get used to a number, before asking them to believe in a bill.",
+  "Money is a promise. For four months, Brazil kept the promise first, and printed the money later.",
+  "Across the border, Argentina had learned what happens when nobody believes the promise at all. That is our next story."
+ ],
+ "scenes": [
+  {
+   "at": "On March 1st, 1994",
+   "type": "map",
+   "focus": [
+    "Brazil"
+   ],
+   "kicker": "March 1, 1994",
+   "lines": [
+    "A currency",
+    "that did not",
+    "exist"
+   ],
+   "foot": "Brazil",
+   "footAt": {
+    "at": "did not exist"
+   }
+  },
+  {
+   "at": "There were no bills",
+   "type": "note",
+   "ghost": true,
+   "label": "0",
+   "labelAt": {
+    "at": "no coins"
+   },
+   "lines": [
+    {
+     "text": "No bills. No coins.",
+     "at": "There were no coins"
+    }
+   ]
+  },
+  {
+   "at": "And yet, from that day on",
+   "type": "statement",
+   "bg": "petrol",
+   "kicker": "From that day on",
+   "lines": [
+    "Salaries",
+    "were set in it"
+   ]
+  },
+  {
+   "at": "Four months later",
+   "type": "line",
+   "head": "Monthly inflation, 1994",
+   "sub": "Consumer prices, percent per month",
+   "points": [
+    [
+     "Mar",
+     42.75
+    ],
+    [
+     "Apr",
+     42.68
+    ],
+    [
+     "May",
+     44.03
+    ],
+    [
+     "Jun",
+     47.43
+    ],
+    [
+     "Jul",
+     6.84
+    ]
+   ],
+   "turn": 3,
+   "marks": [
+    {
+     "i": 3,
+     "text": "47%",
+     "at": "forty-seven percent"
+    },
+    {
+     "i": 4,
+     "text": "6.8%",
+     "at": "less than seven"
+    }
+   ],
+   "source": "IBGE, IPCA"
+  },
+  {
+   "at": "Brazil had spent almost",
+   "type": "statement",
+   "lines": [
+    "A decade",
+    "of force"
+   ],
+   "cut": {
+    "at": "This time"
+   }
+  },
+  {
+   "at": "And that idea had been",
+   "type": "doc",
+   "date": "1984",
+   "title": [
+    "Inertial Inflation",
+    "and Monetary",
+    "Reform"
+   ],
+   "lines": [
+    "An idea",
+    "in a drawer",
+    "for ten years"
+   ],
+   "kicker": "It already existed"
+  },
+  {
+   "at": "@title",
+   "type": "title"
+  },
+  {
+   "at": "To see why it was needed",
+   "type": "number",
+   "kicker": "Inflation in 1993",
+   "value": "2,477%",
+   "valueAt": {
+    "at": "almost two thousand"
+   },
+   "cut": {
+    "at": "five hundred percent"
+   },
+   "notes": [
+    {
+     "text": "in a single year",
+     "at": "five hundred percent"
+    }
+   ],
+   "source": "IBGE, IPCA"
+  },
+  {
+   "at": "Brazil kept changing its money",
+   "type": "cards",
+   "head": "Four new currencies in eight years",
+   "items": [
+    {
+     "big": "1986",
+     "small": "Cruzado",
+     "at": "The cruzado, in 1986"
+    },
+    {
+     "big": "1989",
+     "small": "New cruzado",
+     "at": "The new cruzado"
+    },
+    {
+     "big": "1990",
+     "small": "Cruzeiro",
+     "at": "The cruzeiro, in 1990"
+    },
+    {
+     "big": "1993",
+     "small": "Cruzeiro real",
+     "at": "The cruzeiro real"
+    }
+   ],
+   "source": "Central Bank of Brazil"
+  },
+  {
+   "at": "It had tried freezing prices",
+   "type": "list",
+   "bg": "plum",
+   "items": [
+    {
+     "text": "Freeze prices",
+     "at": "freezing prices"
+    },
+    {
+     "text": "Freeze savings",
+     "at": "freezing people"
+    },
+    {
+     "text": "Nothing held",
+     "at": "Nothing held"
+    }
+   ]
+  },
+  {
+   "at": "The reason was hiding",
+   "type": "statement",
+   "kicker": "The reason",
+   "lines": [
+    {
+     "text": "Memory",
+     "at": "memory."
+    }
+   ]
+  },
+  {
+   "at": "The landlord raises",
+   "type": "cycle",
+   "head": "Why prices kept rising",
+   "items": [
+    {
+     "label": "Rent",
+     "at": "raises the rent"
+    },
+    {
+     "label": "Bread",
+     "at": "The baker"
+    },
+    {
+     "label": "Wages",
+     "at": "because wages"
+    }
+   ],
+   "foot": "Each one catching up with the last",
+   "footAt": {
+    "at": "last month"
+   }
+  },
+  {
+   "at": "Economists called it inertial",
+   "type": "statement",
+   "bg": "indigo",
+   "kicker": "Economists called it",
+   "lines": [
+    "Inertial inflation"
+   ],
+   "foot": "Prices rise because they rose yesterday",
+   "footAt": {
+    "at": "Prices rise today"
+   }
+  },
+  {
+   "at": "In 1984, two Brazilian economists",
+   "type": "doc",
+   "date": "Washington, 1984",
+   "title": [
+    "A strange",
+    "proposal"
+   ],
+   "kicker": "Two economists",
+   "lines": [
+    {
+     "text": "Persio Arida",
+     "at": "Persio Arida"
+    },
+    {
+     "text": "André Lara Resende",
+     "at": "André Lara Resende"
+    }
+   ]
+  },
+  {
+   "at": "Don't fight the habit",
+   "type": "statement",
+   "lines": [
+    "Don’t fight the habit",
+    {
+     "text": "Use it",
+     "at": "Use it"
+    }
+   ]
+  },
+  {
+   "at": "Create a second currency",
+   "type": "chain",
+   "head": "The proposal",
+   "items": [
+    {
+     "label": "Two currencies",
+     "sub": "one bad, one good",
+     "icon": "coin",
+     "at": "Create a second"
+    },
+    {
+     "label": "Prices move",
+     "sub": "to the good money",
+     "icon": "tag",
+     "at": "People will move"
+    },
+    {
+     "label": "Switch off the old",
+     "sub": "once everyone moved",
+     "icon": "lock",
+     "at": "switch the old one off"
+    }
+   ]
+  },
+  {
+   "at": "The economist Rudi Dornbusch",
+   "type": "statement",
+   "bg": "petrol",
+   "kicker": "Lara Resende + Arida",
+   "lines": [
+    {
+     "text": "Larida",
+     "at": "the Larida plan"
+    }
+   ]
+  },
+  {
+   "at": "But in 1986, Brazil chose",
+   "type": "number",
+   "kicker": "Brazil chose a price freeze",
+   "value": "1986",
+   "notes": [
+    {
+     "text": "It collapsed",
+     "at": "The freeze collapsed"
+    }
+   ],
+   "cut": {
+    "at": "The freeze collapsed"
+   }
+  },
+  {
+   "at": "In May 1993, President",
+   "type": "name",
+   "name": [
+    "Fernando",
+    "Henrique",
+    "Cardoso"
+   ],
+   "initials": "FHC",
+   "kicker": "May 1993",
+   "role": "Finance minister. A sociologist.",
+   "roleAt": {
+    "at": "a sociologist"
+   },
+   "portrait": "fhc"
+  },
+  {
+   "at": "So he surrounded himself",
+   "type": "chain",
+   "bg": "indigo",
+   "head": "The team",
+   "items": [
+    {
+     "label": "The minister",
+     "sub": "politics",
+     "icon": "person",
+     "at": "So he surrounded"
+    },
+    {
+     "label": "The economists",
+     "sub": "including Arida and Lara Resende",
+     "icon": "doc",
+     "at": "and the authors"
+    }
+   ]
+  },
+  {
+   "at": "First came the boring part",
+   "type": "list",
+   "head": "Step one",
+   "items": [
+    {
+     "text": "Raise taxes",
+     "at": "raising taxes"
+    },
+    {
+     "text": "Hold back spending",
+     "at": "holding back"
+    },
+    {
+     "text": "Then, the invention",
+     "at": "Then came the invention"
+    }
+   ]
+  },
+  {
+   "at": "They called it the URV",
+   "type": "number",
+   "value": "URV",
+   "kicker": "The Real Unit of Value",
+   "notes": [
+    {
+     "text": "1 URV = about 1 US dollar",
+     "at": "One URV was worth"
+    },
+    {
+     "text": "A new price in old money, every day",
+     "at": "And every day"
+    }
+   ]
+  },
+  {
+   "at": "On March 1st, six hundred",
+   "type": "bars",
+   "head": "One URV, in cruzeiros reais",
+   "items": [
+    {
+     "label": "March 1, 1994",
+     "value": 647.5,
+     "text": "647",
+     "at": "six hundred"
+    },
+    {
+     "label": "June 30, 1994",
+     "value": 2750,
+     "text": "2,750",
+     "at": "two thousand seven",
+     "hot": true
+    }
+   ],
+   "source": "Central Bank of Brazil"
+  },
+  {
+   "at": "Now imagine a pair of shoes",
+   "type": "duel",
+   "head": "The same pair of shoes",
+   "left": {
+    "label": "In the old money",
+    "from": 12950,
+    "to": 55000,
+    "unit": "cruzeiros reais"
+   },
+   "right": {
+    "label": "In the new unit",
+    "value": "20",
+    "unit": "URVs, every day",
+    "at": "twenty URVs"
+   },
+   "start": {
+    "at": "In the old money"
+   },
+   "end": {
+    "at": "it never moves"
+   },
+   "dates": [
+    "March 1994",
+    "June 1994"
+   ],
+   "source": "Illustration, using official URV values"
+  },
+  {
+   "at": "That was the trick",
+   "type": "chain",
+   "head": "Everyone moved, one by one",
+   "items": [
+    {
+     "label": "Salaries",
+     "sub": "by law",
+     "icon": "person",
+     "at": "Salaries switched"
+    },
+    {
+     "label": "Contracts",
+     "icon": "doc",
+     "sub": "by agreement",
+     "at": "Contracts followed"
+    },
+    {
+     "label": "Price tags",
+     "icon": "tag",
+     "sub": "by habit",
+     "at": "then price tags"
+    }
+   ]
+  },
+  {
+   "at": "Day after day, Brazilians",
+   "type": "statement",
+   "bg": "petrol",
+   "lines": [
+    "Stable, because it",
+    {
+     "text": "was not money yet",
+     "at": "it was not money"
+    }
+   ]
+  },
+  {
+   "at": "Then, on July 1st, 1994",
+   "type": "note",
+   "ghost": true,
+   "head": "July 1, 1994",
+   "label": "URV",
+   "fill": {
+    "at": "One URV became"
+   },
+   "fillLabel": "REAL",
+   "lines": [
+    {
+     "text": "1 URV = 1 real",
+     "at": "became one real"
+    }
+   ]
+  },
+  {
+   "at": "More than nine hundred million",
+   "type": "number",
+   "value": "900 million",
+   "kicker": "More than",
+   "valueAt": {
+    "at": "nine hundred million"
+   },
+   "notes": [
+    {
+     "text": "banknotes, waiting in the banks",
+     "at": "already waiting"
+    },
+    {
+     "text": "Part of them printed in Europe",
+     "at": "part of them"
+    }
+   ],
+   "source": "Agência Brasil"
+  },
+  {
+   "at": "In June, prices had risen",
+   "type": "line",
+   "head": "Monthly inflation, 1994",
+   "sub": "Consumer prices, percent per month",
+   "points": [
+    [
+     "Mar",
+     42.75
+    ],
+    [
+     "Apr",
+     42.68
+    ],
+    [
+     "May",
+     44.03
+    ],
+    [
+     "Jun",
+     47.43
+    ],
+    [
+     "Jul",
+     6.84
+    ],
+    [
+     "Aug",
+     1.86
+    ],
+    [
+     "Sep",
+     1.53
+    ],
+    [
+     "Oct",
+     2.62
+    ]
+   ],
+   "turn": 3,
+   "marks": [
+    {
+     "i": 3,
+     "text": "47%",
+     "at": "forty-seven percent"
+    },
+    {
+     "i": 4,
+     "text": "6.8%",
+     "at": "less than seven",
+     "dx": 0
+    },
+    {
+     "i": 5,
+     "text": "1.9%",
+     "at": "less than two",
+     "dx": 0
+    },
+    {
+     "i": 7,
+     "text": "2.6%",
+     "at": "Four years later"
+    }
+   ],
+   "source": "IBGE, IPCA"
+  },
+  {
+   "at": "inflation for the entire year",
+   "type": "number",
+   "kicker": "Inflation in 1998",
+   "value": "1.65%",
+   "notes": [
+    "for the entire year"
+   ],
+   "source": "IBGE, IPCA"
+  },
+  {
+   "at": "It changed politics too",
+   "type": "hbars",
+   "head": "May 1994, polls",
+   "max": 60,
+   "items": [
+    {
+     "label": "Lula",
+     "value": 41,
+     "text": "41%",
+     "at": "polls had Lula"
+    },
+    {
+     "label": "Cardoso",
+     "value": 17,
+     "text": "17%",
+     "at": "ahead of Cardoso"
+    }
+   ],
+   "source": "Poll compilation, May 1994"
+  },
+  {
+   "at": "In October, Cardoso won",
+   "type": "number",
+   "bg": "indigo",
+   "kicker": "October 1994",
+   "value": "54%",
+   "valueAt": {
+    "at": "fifty-four"
+   },
+   "notes": [
+    {
+     "text": "Cardoso wins in the first round",
+     "at": "in the first round"
+    }
+   ]
+  },
+  {
+   "at": "But the real was not magic",
+   "type": "statement",
+   "lines": [
+    "Not magic"
+   ],
+   "cut": {
+    "at": "was not magic"
+   }
+  },
+  {
+   "at": "The International Monetary Fund",
+   "type": "statement",
+   "bg": "plum",
+   "kicker": "The IMF",
+   "lines": [
+    "Refused to back it"
+   ],
+   "foot": "It thought the budget cuts were too weak",
+   "footAt": {
+    "at": "because it thought"
+   },
+   "source": "IMF Independent Evaluation Office"
+  },
+  {
+   "at": "To protect the new currency",
+   "type": "list",
+   "head": "The price of stability",
+   "items": [
+    {
+     "text": "Very high interest rates",
+     "at": "kept interest rates"
+    },
+    {
+     "text": "An overvalued currency",
+     "at": "let the real become"
+    }
+   ],
+   "source": "NBER"
+  },
+  {
+   "at": "In January 1999",
+   "type": "note",
+   "head": "January 1999",
+   "label": "REAL",
+   "cut": {
+    "at": "the link to the dollar"
+   },
+   "lines": [
+    {
+     "text": "The currency plunged",
+     "at": "the currency plunged"
+    }
+   ]
+  },
+  {
+   "at": "And still, the old spiral",
+   "type": "statement",
+   "lines": [
+    "The spiral",
+    "did not come back"
+   ]
+  },
+  {
+   "at": "In 1990, Brazil grabbed",
+   "type": "cards",
+   "bg": "petrol",
+   "head": "Two ways to stop inflation",
+   "items": [
+    {
+     "big": "1990",
+     "small": "Take the money",
+     "at": "Brazil grabbed"
+    },
+    {
+     "big": "1994",
+     "small": "Build the trust",
+     "at": "In 1994, it did"
+    }
+   ]
+  },
+  {
+   "at": "It announced every step",
+   "type": "list",
+   "items": [
+    {
+     "text": "Announce every step",
+     "at": "announced every step"
+    },
+    {
+     "text": "Get used to a number",
+     "at": "let people get used"
+    },
+    {
+     "text": "Then trust a bill",
+     "at": "before asking"
+    }
+   ]
+  },
+  {
+   "at": "Money is a promise",
+   "type": "note",
+   "lines": [
+    {
+     "text": "Money is a promise",
+     "at": "Money is a promise"
+    }
+   ]
+  },
+  {
+   "at": "For four months, Brazil",
+   "type": "statement",
+   "lines": [
+    {
+     "text": "First, the promise",
+     "at": "For four months"
+    },
+    {
+     "text": "Then, the money",
+     "at": "printed the money"
+    }
+   ]
+  },
+  {
+   "at": "Across the border, Argentina",
+   "type": "map",
+   "focus": [
+    "Argentina",
+    "Brazil"
+   ],
+   "hot": [
+    "Argentina"
+   ],
+   "bg": "indigo",
+   "kicker": "Next door",
+   "lines": [
+    "Argentina"
+   ],
+   "foot": "When nobody believes the promise",
+   "footAt": {
+    "at": "nobody believes"
+   }
+  }
+ ]
+}
