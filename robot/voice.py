@@ -29,6 +29,7 @@ def mock(text, *_):                            # ensaio sem voz: serve para test
         d = .058 + (.32 if ch in '.!?:' else .16 if ch == ',' else 0); st.append(t); t += d; en.append(t)
     return np.zeros(int((t + .1) * SR), np.float32), list(text), st, en
 def main(ep, mode):
+    if mode == 'teste': CFG['voice'].update(CFG['test_voice'])   # voz gratuita, só para avaliar; nunca publica
     E = load(ep); P = paragraphs(E); out, chars, pauses = [np.zeros(int(.55 * SR), np.float32)], [], {}
     t = .55; i = 0
     for item in E['script']:

@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       ep: { description: 'Episódio (ex.: ep02)', required: true }
-      mode: { description: 'eleven = voz real; mock = ensaio sem voz e sem publicar', default: eleven, type: choice, options: [eleven, mock] }
+      mode: { description: 'eleven = voz do canal; teste = voz gratuita, sem publicar; mock = sem voz, sem publicar', default: eleven, type: choice, options: [eleven, teste, mock] }
 permissions: { contents: write }
 concurrency: { group: producao, cancel-in-progress: false }
 jobs:
