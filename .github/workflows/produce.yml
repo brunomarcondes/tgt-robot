@@ -1,0 +1,80 @@
+name: Produzir episódio
+on:
+  push:
+    branches: [main]
+    paths: ['episodes/*/episode.json']
+  workflow_dispatch:
+    inputs:
+      ep: { description: 'Episódio (ex.: ep02)', required: true }
+      mode: { description: 'eleven = voz real; mock = ensaio sem voz e sem publicar', default: eleven, type: choice, options: [eleven, mock] }
+permissions: { contents: write }
+concurrency: { group: producao, cancel-in-progress: false }
+jobs:
+  preparar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs: { ep: '${{ steps.ep.outputs.ep }}', mode: '${{ steps.ep.outputs.mode }}' }
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 2 }
+      - id: ep
+        env: { IN_EP: '${{ inputs.ep }}', IN_MODE: '${{ inputs.mode }}' }
+        run: |
+          EP="$IN_EP"
+          if [ -z "$EP" ]; then EP=$(git diff --name-only HEAD^ HEAD -- 'episodes/*/episode.json' | head -1 | cut -d/ -f2); fi
+          [[ "$EP" =~ ^ep[0-9]{2,3}$ ]] || { echo "::error::episódio inválido"; exit 1; }
+          echo "ep=$EP" >> "$GITHUB_OUTPUT"; echo "mode=${IN_MODE:-eleven}" >> "$GITHUB_OUTPUT"
+      - uses: ./.github/setup
+      - uses: actions/cache@v4
+        with: { path: cache/voice, key: 'voz-${{ steps.ep.outputs.ep }}-${{ github.run_id }}', restore-keys: 'voz-${{ steps.ep.outputs.ep }}-' }
+      - env: { EP: '${{ steps.ep.outputs.ep }}', MODE: '${{ steps.ep.outputs.mode }}', ELEVENLABS_API_KEY: '${{ secrets.ELEVENLABS_API_KEY }}' }
+        run: |
+          python robot/check.py $EP && python robot/images.py $EP && python robot/voice.py $EP $MODE && python robot/timeline.py $EP
+          python robot/render.py $EP probe && python robot/render.py $EP thumb && python robot/music.py $EP long && python robot/music.py $EP short
+      - uses: actions/upload-artifact@v4
+        with: { name: base, path: build/, retention-days: 3 }
+  desenhar:
+    needs: preparar
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      matrix:
+        parte: ['long 0 8', 'long 1 8', 'long 2 8', 'long 3 8', 'long 4 8', 'long 5 8', 'long 6 8', 'long 7 8', 'short 0 2', 'short 1 2']
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/setup
+      - uses: actions/download-artifact@v4
+        with: { name: base, path: build/ }
+      - env: { EP: '${{ needs.preparar.outputs.ep }}' }
+        run: python robot/render.py $EP ${{ matrix.parte }}
+      - uses: actions/upload-artifact@v4
+        with: { name: 'parte-${{ strategy.job-index }}', path: 'build/*/[ls]*_[0-9][0-9].mp4', retention-days: 3 }
+  publicar:
+    needs: [preparar, desenhar]
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env: { EP: '${{ needs.preparar.outputs.ep }}', MODE: '${{ needs.preparar.outputs.mode }}', GH_TOKEN: '${{ github.token }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ./.github/setup
+      - uses: actions/download-artifact@v4
+        with: { name: base, path: build/ }
+      - uses: actions/download-artifact@v4
+        with: { pattern: 'parte-*', path: partes }
+      - run: |
+          find partes -name '*.mp4' -exec cp {} build/$EP/ \;
+          [ "$(ls build/$EP/long_*.mp4 | wc -l)" = 8 ] && [ "$(ls build/$EP/short_*.mp4 | wc -l)" = 2 ]
+          python robot/assemble.py $EP $MODE
+          TAG="$EP-$MODE"; gh release view "$TAG" >/dev/null 2>&1 || gh release create "$TAG" --title "$TAG" --notes "Produzido pelo robô"
+          gh release upload "$TAG" build/$EP/tgt-*.mp4 build/$EP/tgt-*.srt build/$EP/thumb.png build/$EP/metadata.json --clobber
+          echo "RELEASE_URL=https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG" >> "$GITHUB_ENV"
+      - if: env.MODE == 'eleven'
+        env:
+          WINDSOR_API_KEY: ${{ secrets.WINDSOR_API_KEY }}
+          WINDSOR_ACCOUNT: ${{ secrets.WINDSOR_ACCOUNT }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+        run: |
+          python robot/publish.py $EP
+          if [ -f episodes/$EP/published.json ]; then git config user.name "Robo TGT"; git config user.email "robo@users.noreply.github.com"; git add episodes/$EP/published.json; git commit -m "$EP publicado" && git pull --rebase && git push || true; fi

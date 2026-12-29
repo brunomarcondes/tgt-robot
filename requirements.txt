@@ -1,0 +1,7 @@
+playwright==1.63.0
+numpy
+scipy
+soundfile
+pillow
+google-api-python-client
+google-auth

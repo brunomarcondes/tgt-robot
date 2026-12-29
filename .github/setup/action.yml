@@ -1,0 +1,12 @@
+name: Preparar máquina
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-node@v4
+      with: { node-version: '22' }
+    - uses: actions/setup-python@v5
+      with: { python-version: '3.13', cache: pip }
+    - shell: bash
+      run: |
+        npm ci --silent && pip install -q -r requirements.txt
+        command -v ffmpeg >/dev/null || (sudo apt-get update -q && sudo apt-get install -yq ffmpeg)
