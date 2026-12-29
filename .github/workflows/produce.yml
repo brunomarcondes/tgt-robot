@@ -29,8 +29,14 @@ jobs:
         with: { path: cache/voice, key: 'voz-${{ steps.ep.outputs.ep }}-${{ github.run_id }}', restore-keys: 'voz-${{ steps.ep.outputs.ep }}-' }
       - env: { EP: '${{ steps.ep.outputs.ep }}', MODE: '${{ steps.ep.outputs.mode }}', ELEVENLABS_API_KEY: '${{ secrets.ELEVENLABS_API_KEY }}' }
         run: |
-          python robot/check.py $EP && python robot/images.py $EP && python robot/voice.py $EP $MODE && python robot/timeline.py $EP
-          python robot/render.py $EP probe && python robot/render.py $EP thumb && python robot/music.py $EP long && python robot/music.py $EP short
+          python robot/check.py $EP
+          python robot/images.py $EP
+          python robot/voice.py $EP $MODE
+          python robot/timeline.py $EP
+          python robot/render.py $EP probe
+          python robot/render.py $EP thumb
+          python robot/music.py $EP long
+          python robot/music.py $EP short
       - uses: actions/upload-artifact@v4
         with: { name: base, path: build/, retention-days: 3 }
   desenhar:
